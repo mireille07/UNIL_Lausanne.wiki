@@ -50,12 +50,18 @@ This time we clean data:
 - Lemmatisation
 - Vectorization
 
-we did try different approach, on the code we delete the bad one and left the best one.
+we did try different approaches
+
+## Our results With Data cleaning 
+
+
+![result_cleaning](https://user-images.githubusercontent.com/69363138/209013944-29a5390b-4d0d-4386-8fe4-4159c57e87c3.PNG)
 
 ### 5) Submission
 We used the model giving the best accuracy (Logistic regression )after cleaning the dataset named 'unlabelled_test_dat.cvs', then we need to decode our result {0,1,2,3,4,5}->{A1,A2,B1,B2,C1,C2} same format as in the file 'sample_submission.cvs', download in csv format and submit in Kaggle.
 
-### 6) Our results
+### 6- Improving Models
 
-    # - Without Data cleaning 
+
+
 
