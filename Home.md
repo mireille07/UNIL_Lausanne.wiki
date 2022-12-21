@@ -44,10 +44,16 @@ We implement the models show in class without cleaning. We use a Tf-idf vectoriz
 ![our results](https://user-images.githubusercontent.com/69363138/209012168-83b61e3f-7b8e-4304-b1cf-5db962acb919.PNG)
 
 ### 4) Cleaning data
-This time we clean data: remove punctuation, tokenisation, lemmatisation\stemming, vectorization
+This time we clean data:
+- Remove punctuation
+- Tokenisation
+- Lemmatisation
+- Vectorization
+
 we did try different approach, on the code we delete the bad one and left the best one.
+
 ### 5) Submission
-We use our best model with the cleaned sentence of file 'unlabelled_test_dat.cvs', then we need to decode our result {0,1,2,3,4,5}->{A1,A2,B1,B2,C1,C2} same format as in the file 'sample_submission.cvs', download in csv format and submit in Kaggle.
+We used the model giving the best accuracy (Logistic regression )after cleaning the dataset named 'unlabelled_test_dat.cvs', then we need to decode our result {0,1,2,3,4,5}->{A1,A2,B1,B2,C1,C2} same format as in the file 'sample_submission.cvs', download in csv format and submit in Kaggle.
 
 ### 6) Our results
 
