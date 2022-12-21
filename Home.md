@@ -37,7 +37,7 @@ The dataset doesn't have missing value and there are more or less the same numbe
 ### 3) Model without cleaning
 We implement the models show in class without cleaning. We use a Tf-idf vectorizer and do hyperparameter tuning to find the best hyperparameter and check the results obtained.
 
-  ###Our results Without Data cleaning 
+  ## Our results Without Data cleaning 
 
   
   
