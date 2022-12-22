@@ -3,10 +3,9 @@ Welcome to the UNIL_Lausanne wiki!
 
 # Data Mining & Machines Learning
 ---
-## Project 2022 : Detecting the difficulty level of French texts
----
-## Group : Lausanne
-partcipants: Mireille Adjaoute and Lorenzo Corno
+![1](https://user-images.githubusercontent.com/69363138/209127411-79d8238b-b1dd-4fba-a886-699bb9fc60dd.png)
+
+
 
 ## Description : 
 As described above in the project 's Title, the main goal of this Kaggle competition is to predict the difficulty level of a french text according to the The Common European Framework of Reference for Languages that describes 6 level of language : A1, A2, B1, B2, C1, C2.
